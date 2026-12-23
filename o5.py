@@ -1,9 +1,8 @@
-import sys
+n = int(input())
+Arr = list(map(int,input().split()))
 
-data = list(map(int, sys.stdin.read().split()))
-n = data[-1]
+for i in range(int(n/2)):
+    Arr[i], Arr[n-i-1] = Arr[n-i-1], Arr[i]
 
-A = [i for i in data[:-1] if i != n]
-
-print(*A)
-print(len(A))
+for i in Arr:
+    print(i)
